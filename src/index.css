@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #363a3a;
+  --card: #0f1720;
+  --muted: #9aa4b2;
+}
+
+/* Light theme variables */
+.light {
+  --bg: #b3d2e9;       /* Light background blue */
+  --card: #165dc7;     /* Light card color (blue) */
+  --muted: #112438;    /* Muted grey */
+}
+/* Light mode text color */
+
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+a:hover {
+  color: rgb(15, 9, 213);
+}
+
+/* Utility tweaks */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* small custom components */
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 6px 18px rgba(179, 184, 206, 0.6);
+}
+
+/* Light mode link color fix */
+.light a {
+  color: #201f23;
+}
+
+/* responsive spacing for navbar */
+@media (min-width: 768px) {
+  .desktop-only {
+    display: block;
+  }
+}
